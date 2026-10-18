@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-10-10T14:57:08.2853010Z",
-  "totalActiveMods": 517,
+  "exportedAt": "2026-10-18T20:04:06.8217807Z",
+  "totalActiveMods": 512,
   "mods": [
     {
       "author": "Veltaris",
@@ -12,7 +12,7 @@
       "author": "Captolamia",
       "name": "[CAP] RICS Personal Storage",
       "steamId": "3790491147",
-      "version": null
+      "version": "1.0.0"
     },
     {
       "author": "Captolamia",
@@ -24,13 +24,19 @@
       "author": "Captolamia",
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
-      "version": "1.51.0"
+      "version": "1.54.0"
     },
     {
       "author": "DRILLED_HEAD",
       "name": "[DHM]Hybrid-Powered Gravships",
       "steamId": "3524491355",
       "version": "1.0.0.0"
+    },
+    {
+      "author": "DarthSergeant",
+      "name": "[DSGT] Nurse Job",
+      "steamId": "1820501433",
+      "version": null
     },
     {
       "author": "FrozenSnowFox",
@@ -252,30 +258,12 @@
       "author": "Alsariul",
       "name": "Anomaly for Gravship",
       "steamId": "3558784993",
-      "version": null
+      "version": "1.1.0"
     },
     {
       "author": "Zoarak963",
       "name": "Anomaly Research Asteroid",
       "steamId": "3527726648",
-      "version": null
-    },
-    {
-      "author": "Willow,  Erin, , Taranchuk",
-      "name": "Anthrosonae",
-      "steamId": "2902258418",
-      "version": null
-    },
-    {
-      "author": "KarmaDreamer",
-      "name": "Anthrosonae Nice Health Tab",
-      "steamId": "3568858191",
-      "version": null
-    },
-    {
-      "author": "Lythical,  Erin",
-      "name": "Anthrosonae: Felines",
-      "steamId": "3687739122",
       "version": null
     },
     {
@@ -310,9 +298,21 @@
     },
     {
       "author": "ZIOM",
+      "name": "Arsenal - America Founding Weapon Pack",
+      "steamId": "3818357505",
+      "version": "1.0.0"
+    },
+    {
+      "author": "ZIOM",
       "name": "Arsenal - Core",
       "steamId": "3807049445",
       "version": "1.4.0"
+    },
+    {
+      "author": "ZIOM",
+      "name": "Arsenal - France Weapon Pack",
+      "steamId": "3819542973",
+      "version": "1.0.0"
     },
     {
       "author": "IcyCheeseCake",
@@ -339,6 +339,12 @@
       "version": "1.0.0"
     },
     {
+      "author": "ZIOM",
+      "name": "Arsenal - Wild West Weapon Pack",
+      "steamId": "3818432352",
+      "version": "1.0.0"
+    },
+    {
       "author": "ThatHitmann",
       "name": "Ashe Anomaly Storyteller",
       "steamId": "3245655111",
@@ -357,6 +363,12 @@
       "version": null
     },
     {
+      "author": "Defi",
+      "name": "Auto-Cut Blight - 1.6",
+      "steamId": "3520167264",
+      "version": null
+    },
+    {
       "author": "AUTOMATIC",
       "name": "Autocleaner",
       "steamId": "2051042827",
@@ -366,12 +378,6 @@
       "author": "Dingo",
       "name": "Autoclose Event Notifications",
       "steamId": "3226920093",
-      "version": null
-    },
-    {
-      "author": "Defi",
-      "name": "Auto-Cut Blight - 1.6",
-      "steamId": "3520167264",
       "version": null
     },
     {
@@ -438,7 +444,7 @@
       "author": "Alsariul",
       "name": "Biotech for Lightness",
       "steamId": "3727972463",
-      "version": "1.0.1"
+      "version": "1.1.0"
     },
     {
       "author": "22、昏暗",
@@ -504,18 +510,6 @@
       "author": "ferny",
       "name": "Character Development",
       "steamId": "3770112044",
-      "version": null
-    },
-    {
-      "author": "void",
-      "name": "Character Editor",
-      "steamId": "1874644848",
-      "version": "1.6.1"
-    },
-    {
-      "author": "rabiosus",
-      "name": "CharacterEditor-VPsyE compatibility patch",
-      "steamId": "3639594145",
       "version": null
     },
     {
@@ -651,9 +645,15 @@
       "version": null
     },
     {
-      "author": "cat2002 - Troopersmith1 - Linq- deathrat",
-      "name": "Death Rattle Continued [1.2+]",
-      "steamId": "2896207870",
+      "author": "Alias",
+      "name": "De-generalize Work",
+      "steamId": "2011655761",
+      "version": "2.0.0"
+    },
+    {
+      "author": "senseless fearful",
+      "name": "Death Details",
+      "steamId": "3816047324",
       "version": null
     },
     {
@@ -661,12 +661,6 @@
       "name": "Deep Orbit",
       "steamId": "3533793836",
       "version": null
-    },
-    {
-      "author": "Alias",
-      "name": "De-generalize Work",
-      "steamId": "2011655761",
-      "version": "2.0.0"
     },
     {
       "author": "DetVisor",
@@ -744,7 +738,7 @@
       "author": "telardo",
       "name": "DragSelect",
       "steamId": "2599942235",
-      "version": "1.6.0.2"
+      "version": "1.7.0.1"
     },
     {
       "author": "Daniel",
@@ -760,51 +754,51 @@
     },
     {
       "author": "Dubwise",
+      "name": "Dub's Paint Shop",
+      "steamId": "1579516669",
+      "version": "1.2.1224"
+    },
+    {
+      "author": "Dubwise",
       "name": "Dubs Apparel Tweaks",
       "steamId": "2296697286",
-      "version": "1.6.1"
+      "version": "1.6.22"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Break Mod",
       "steamId": "1722398508",
-      "version": "1.0.1685"
+      "version": "1.0.2152"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Mint Menus",
       "steamId": "1446523594",
-      "version": "1.3.1684"
+      "version": "1.3.1691"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Mint Minimap",
       "steamId": "1662119905",
-      "version": "1.3.800"
-    },
-    {
-      "author": "Dubwise",
-      "name": "Dub's Paint Shop",
-      "steamId": "1579516669",
-      "version": "1.2.1198"
+      "version": "1.3.821"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Rimatomics",
       "steamId": "1127530465",
-      "version": "1.7.3551"
+      "version": "1.7.3976"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Rimkit",
       "steamId": "832333531",
-      "version": "1.5.2023"
+      "version": "1.5.2051"
     },
     {
       "author": "Dubwise",
       "name": "Dubs Skylights",
       "steamId": "833899765",
-      "version": "1.5.3070"
+      "version": "1.5.3097"
     },
     {
       "author": "BJR1984",
@@ -829,18 +823,6 @@
       "name": "EdB Prepare Carefully",
       "steamId": "735106432",
       "version": null
-    },
-    {
-      "author": "Vectorial1024",
-      "name": "Elite Archotech",
-      "steamId": "1744648077",
-      "version": null
-    },
-    {
-      "author": "Vectorial1024",
-      "name": "Elite Bionics Framework",
-      "steamId": "1665403571",
-      "version": "6.0.8"
     },
     {
       "author": "Zaljerem",
@@ -951,12 +933,6 @@
       "version": "2.5.0.3"
     },
     {
-      "author": "Zaljerem",
-      "name": "Forsakens (Continued)",
-      "steamId": "3263003456",
-      "version": "1.0.2"
-    },
-    {
       "author": "AOBA",
       "name": "Fortified Features Framework",
       "steamId": "3498575851",
@@ -1020,7 +996,7 @@
       "author": "SirProok",
       "name": "Grievous Wounds",
       "steamId": "3459265518",
-      "version": null
+      "version": "2.0.0"
     },
     {
       "author": "MakeItSo",
@@ -1056,7 +1032,7 @@
       "author": "Andreas Pardeike",
       "name": "Harmony",
       "steamId": "2009463077",
-      "version": "2.4.2.0"
+      "version": "3.0.1.0"
     },
     {
       "author": "Ykara (Updated for 1.1 by Ogliss)",
@@ -1068,7 +1044,7 @@
       "author": "Lytalm",
       "name": "Harvesting Is Plant Cutting (Continued)",
       "steamId": "2217516817",
-      "version": "1.6.0"
+      "version": "1.7.0"
     },
     {
       "author": "Andromeda",
@@ -1078,7 +1054,7 @@
     },
     {
       "author": "Geojak",
-      "name": "HostileEmpireSpaceFaction",
+      "name": "Hostile Empire Space Faction",
       "steamId": "3556886146",
       "version": null
     },
@@ -1125,12 +1101,6 @@
       "version": null
     },
     {
-      "author": "lordfelix",
-      "name": "Immersive Warfare",
-      "steamId": "3815290781",
-      "version": null
-    },
-    {
       "author": "Zaf",
       "name": "Inject Genes",
       "steamId": "2918091446",
@@ -1158,7 +1128,7 @@
       "author": "Andreas Pardeike",
       "name": "Just Ignore Me Passing (Continued)",
       "steamId": "3503627342",
-      "version": "1.6.1"
+      "version": "1.7.0"
     },
     {
       "author": "Mlie",
@@ -1224,7 +1194,7 @@
       "author": "ilyvion",
       "name": "Loading Progress",
       "steamId": "3535481557",
-      "version": "0.18.0"
+      "version": "0.20.0"
     },
     {
       "author": "Nekoemi, zed_0xff",
@@ -1242,7 +1212,7 @@
       "author": "AlenDio",
       "name": "Make Your Bulk",
       "steamId": "3386316410",
-      "version": "5.0"
+      "version": "5.1"
     },
     {
       "author": "Ariandel",
@@ -1332,7 +1302,7 @@
       "author": "astryl",
       "name": "Modern Notifications",
       "steamId": "3752932665",
-      "version": "1.6.1"
+      "version": "1.7.1"
     },
     {
       "author": "astryl",
@@ -1392,7 +1362,7 @@
       "author": "AmCh",
       "name": "Need Bar Overflow",
       "steamId": "2566316158",
-      "version": "1.4.7"
+      "version": "1.5.0"
     },
     {
       "author": "Sovereign, Elseud, DetVisor, Visandar, Alite",
@@ -1458,13 +1428,7 @@
       "author": "Mlie",
       "name": "No Version Warning",
       "steamId": "2599504692",
-      "version": "1.6.115"
-    },
-    {
-      "author": "divineDerivative",
-      "name": "Non-Binary Gender",
-      "steamId": "3109763692",
-      "version": null
+      "version": "1.6.116"
     },
     {
       "author": "Loregret",
@@ -1497,12 +1461,6 @@
       "version": null
     },
     {
-      "author": "Darth_Sergeant",
-      "name": "Nurse Job",
-      "steamId": "1820501433",
-      "version": null
-    },
-    {
       "author": "Nikuhaku",
       "name": "Objection",
       "steamId": "3511857004",
@@ -1527,21 +1485,21 @@
       "version": null
     },
     {
+      "author": "Peppsen",
+      "name": "P-Music",
+      "steamId": "725130005",
+      "version": null
+    },
+    {
       "author": "ISOREX,  legodude17,  Taranchuk,  TreadTheDawnGames,  mycroftjr,  Inglix,  fofajardo",
       "name": "Pawn Editor",
       "steamId": "3219801790",
-      "version": "1.2.0"
+      "version": "1.2.1"
     },
     {
       "author": "José Ángel Soler Ortiz,  Densevoid",
       "name": "Peer Pressure (Continued)",
       "steamId": "3605155621",
-      "version": null
-    },
-    {
-      "author": "Arkymn",
-      "name": "Performance - Slower Pawn Tick Rate",
-      "steamId": "3524116050",
       "version": null
     },
     {
@@ -1560,18 +1518,12 @@
       "author": "Scherub",
       "name": "Planning Extended",
       "steamId": "2877392159",
-      "version": "1.17.0"
+      "version": "1.18.0"
     },
     {
       "author": "Swiety Judasz",
       "name": "Plants and Mushrooms Retexture",
       "steamId": "3620131414",
-      "version": null
-    },
-    {
-      "author": "Peppsen",
-      "name": "P-Music",
-      "steamId": "725130005",
       "version": null
     },
     {
@@ -1584,7 +1536,7 @@
       "author": "PRNS_hegel",
       "name": "Ponytail is Kawaii (Continued)",
       "steamId": "2039006216",
-      "version": "1.6.2"
+      "version": "1.7.0"
     },
     {
       "author": "carriedactyl",
@@ -1614,7 +1566,7 @@
       "author": "Zero",
       "name": "Prosthetic Didgets (Continued)",
       "steamId": "2012507402",
-      "version": "1.6.1"
+      "version": "1.7.0"
     },
     {
       "author": "DawnsGlow",
@@ -1641,12 +1593,6 @@
       "version": null
     },
     {
-      "author": "Ingendum",
-      "name": "Raider Swarm Compression",
-      "steamId": "3515541126",
-      "version": null
-    },
-    {
       "author": "Seanggag",
       "name": "Ratkin Xenotype",
       "steamId": "3368691176",
@@ -1665,12 +1611,6 @@
       "version": "1.6.4"
     },
     {
-      "author": "快乐柠萌茶",
-      "name": "Realistic Human Sounds Anime Overhaul",
-      "steamId": "2874326666",
-      "version": null
-    },
-    {
       "author": "Verniy709",
       "name": "Realistic Humansounds HAR Patch",
       "steamId": "2505010072",
@@ -1686,7 +1626,7 @@
       "author": "Zaljerem",
       "name": "Red Alert! (Continued)",
       "steamId": "3559280714",
-      "version": "1.0.6"
+      "version": "1.0.7"
     },
     {
       "author": "StockSounds",
@@ -1743,6 +1683,18 @@
       "version": null
     },
     {
+      "author": "VexedTrees",
+      "name": "Rim-Elves",
+      "steamId": "3028702598",
+      "version": null
+    },
+    {
+      "author": "VexedTrees",
+      "name": "Rim-Gnoblins",
+      "steamId": "3018569666",
+      "version": null
+    },
+    {
       "author": "Airo",
       "name": "Rimbound - Core",
       "steamId": "3397548030",
@@ -1758,7 +1710,7 @@
       "author": "Stokovski",
       "name": "RimCards (Continued)",
       "steamId": "2574106661",
-      "version": "1.6.1"
+      "version": "1.7.0"
     },
     {
       "author": "InfinitySamurai",
@@ -1776,19 +1728,7 @@
       "author": "Dubwise",
       "name": "Rimefeller",
       "steamId": "1321849735",
-      "version": "1.2.2067"
-    },
-    {
-      "author": "VexedTrees",
-      "name": "Rim-Elves",
-      "steamId": "3028702598",
-      "version": null
-    },
-    {
-      "author": "VexedTrees",
-      "name": "Rim-Gnoblins",
-      "steamId": "3018569666",
-      "version": null
+      "version": "1.2.2077"
     },
     {
       "author": "Jaxe",
@@ -1842,7 +1782,7 @@
       "author": "Oskar Potocki",
       "name": "Rimworld: Spartan Foundry (Continued)",
       "steamId": "2562018758",
-      "version": "1.6.2"
+      "version": "1.7.0"
     },
     {
       "author": "telardo",
@@ -1869,15 +1809,9 @@
       "version": null
     },
     {
-      "author": "Roolo, Updated by Ogliss, kotobike",
-      "name": "RunAndGun",
-      "steamId": "3523879860",
-      "version": null
-    },
-    {
-      "author": "MemeGoddess",
-      "name": "RunAndGun - Continued",
-      "steamId": "3562365100",
+      "author": "asunib",
+      "name": "Rules of Engagement",
+      "steamId": "3809985752",
       "version": null
     },
     {
@@ -1891,18 +1825,6 @@
       "name": "Seamless Embrasures",
       "steamId": "2290689449",
       "version": null
-    },
-    {
-      "author": "MemeGoddess",
-      "name": "Search and Destroy (Continued)",
-      "steamId": "3232242247",
-      "version": null
-    },
-    {
-      "author": "CH4AcKO3",
-      "name": "Search and Rescue",
-      "steamId": "3796056278",
-      "version": "0.1.0-alpha.17"
     },
     {
       "author": "avilmask",
@@ -1959,22 +1881,10 @@
       "version": null
     },
     {
-      "author": "PeteTimesSix",
-      "name": "Simple sidearms",
-      "steamId": "927155256",
-      "version": null
-    },
-    {
-      "author": "Original author Runaway,  Current azrazalea",
-      "name": "Simple Trans (Expanded)",
-      "steamId": "3516912373",
-      "version": null
-    },
-    {
       "author": "okradonkey",
       "name": "Single Plant Texture Patch (Continued)",
       "steamId": "2034171041",
-      "version": "1.6.0"
+      "version": "1.7.0"
     },
     {
       "author": "Sl4vP0weR.kotobike",
@@ -2040,7 +1950,7 @@
       "author": "Trunken",
       "name": "Spartan Foundry Warcraft (Continued)",
       "steamId": "2024346916",
-      "version": "1.6.3"
+      "version": "1.7.0"
     },
     {
       "author": "jptrrs",
@@ -2134,12 +2044,6 @@
     },
     {
       "author": "Akarthus",
-      "name": "The Cosmic Odyssey - Bionic Enhancement",
-      "steamId": "3308122656",
-      "version": null
-    },
-    {
-      "author": "Akarthus",
       "name": "The Cosmic Odyssey - Combat Stimulant",
       "steamId": "2645283184",
       "version": null
@@ -2173,12 +2077,6 @@
       "name": "The Sims Traits",
       "steamId": "3604588393",
       "version": null
-    },
-    {
-      "author": "Zaljerem",
-      "name": "The Sims Traits - Fix",
-      "steamId": "3690032727",
-      "version": "1.0.0"
     },
     {
       "author": "Uuugggg",
@@ -2230,7 +2128,7 @@
     },
     {
       "author": "GoldenLumia,  Beast(Original)",
-      "name": "Ultimate Storyteller [1.4-1.6]",
+      "name": "Ultimate Storyteller [1.4-1.7]",
       "steamId": "2887952810",
       "version": "1.2"
     },
@@ -2433,12 +2331,6 @@
       "version": null
     },
     {
-      "author": "Aliza",
-      "name": "Vanilla Fire Modes",
-      "steamId": "3662471742",
-      "version": null
-    },
-    {
       "author": "Oskar Potocki,  Sarg Bjornson",
       "name": "Vanilla Fishing Expanded",
       "steamId": "1914064942",
@@ -2457,7 +2349,7 @@
       "version": null
     },
     {
-      "author": "OskarPotocki,  Atlas,  Kikohi,  Sarg,  Sokyran",
+      "author": "OskarPotocki,  Taranchuk ,  Sarg,  Sokyran",
       "name": "Vanilla Furniture Expanded",
       "steamId": "1718190143",
       "version": null
@@ -2586,12 +2478,6 @@
       "author": "Oskar Potocki,  Sarg Bjornson",
       "name": "Vanilla Landmarks Expanded",
       "steamId": "3656316229",
-      "version": null
-    },
-    {
-      "author": "Aliza",
-      "name": "Vanilla Melee Modes",
-      "steamId": "3675337268",
       "version": null
     },
     {
@@ -2793,7 +2679,7 @@
       "version": null
     },
     {
-      "author": "Oskar Potocki,  Kikohi",
+      "author": "Oskar Potocki,  Kikohi,  NeCobra",
       "name": "Vanilla Storytellers Expanded - Winston Waves",
       "steamId": "3215569151",
       "version": null
@@ -2932,6 +2818,30 @@
     },
     {
       "author": "Sentinel",
+      "name": "VPE - Anima",
+      "steamId": "3462136587",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - Arknights",
+      "steamId": "3484110633",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - Awoken Gauranlen",
+      "steamId": "3458481103",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - Biohazard | Biosoother",
+      "steamId": "3471042591",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
       "name": "VPE - Blader",
       "steamId": "3556391825",
       "version": "1.0"
@@ -2944,8 +2854,32 @@
     },
     {
       "author": "Sentinel",
+      "name": "VPE - Deadlife",
+      "steamId": "3471794187",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - Fleshshaper",
+      "steamId": "3466657119",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - Geomancer",
+      "steamId": "3551731617",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
       "name": "VPE - Gravcaster",
       "steamId": "3526559471",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - Horaxian",
+      "steamId": "3456508582",
       "version": "1.0"
     },
     {
@@ -2955,15 +2889,51 @@
       "version": "1.0"
     },
     {
-      "author": "Morton",
-      "name": "VPE - Hydromancer (Retexture)",
-      "steamId": "3724679401",
-      "version": null
+      "author": "Sentinel",
+      "name": "VPE - Luminis",
+      "steamId": "3559834496",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - Mechanitor",
+      "steamId": "3456931735",
+      "version": "1.0"
     },
     {
       "author": "Sentinel",
       "name": "VPE - Neurophage",
       "steamId": "3610344026",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - Originium",
+      "steamId": "3544302589",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - Oripathy",
+      "steamId": "3458944153",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - PhaseShift",
+      "steamId": "3529964480",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - Pyromancer",
+      "steamId": "3785184597",
+      "version": "1.0"
+    },
+    {
+      "author": "Sentinel",
+      "name": "VPE - Ragnarok Online",
+      "steamId": "3585317973",
       "version": "1.0"
     },
     {
@@ -2979,22 +2949,22 @@
       "version": "1.0"
     },
     {
-      "author": "Morton",
-      "name": "VPE - Umbra (Retexture)",
-      "steamId": "3724143158",
-      "version": null
-    },
-    {
       "author": "Sentinel",
       "name": "VPE - Veincaster",
       "steamId": "3677511885",
       "version": "1.0"
     },
     {
+      "author": "Sentinel",
+      "name": "VPE - Voidweaver",
+      "steamId": "3467913565",
+      "version": "1.0"
+    },
+    {
       "author": "VVenchov",
       "name": "VV - New Harvest",
       "steamId": "3448458106",
-      "version": "11.0"
+      "version": "13.0"
     },
     {
       "author": "Kilo",
@@ -3096,7 +3066,7 @@
       "author": "Zaljerem",
       "name": "Zal's Library",
       "steamId": "3435271181",
-      "version": "1.1.1"
+      "version": "1.1.2"
     },
     {
       "author": "Grey·Oviin/OpenAI Assisted",

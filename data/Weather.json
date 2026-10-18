@@ -586,5 +586,65 @@
     "ModSource": "Alpha Biomes",
     "modactive": true,
     "Version": 1
+  },
+  "VPE_NoctisApocalypsisSTNL": {
+    "DefName": "VPE_NoctisApocalypsisSTNL",
+    "Label": "Night of the apocalypse",
+    "Description": "There is no natural light in the world.\n\n<i><color=#66E0E4FF>VPE - Luminis</color></i>",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "VPE - Luminis",
+    "modactive": true,
+    "Version": 1
+  },
+  "VPE_EternalNightSTNL": {
+    "DefName": "VPE_EternalNightSTNL",
+    "Label": "Eternal night",
+    "Description": "There is no natural light in the world.\n\n<i><color=#66E0E4FF>VPE - Luminis</color></i>",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "VPE - Luminis",
+    "modactive": true,
+    "Version": 1
+  },
+  "OriginiumPollutionSTNL": {
+    "DefName": "OriginiumPollutionSTNL",
+    "Label": "Originium Pollution",
+    "Description": "A cloud of originium pollution is passing in the area, causing burns to everyone without anti toxin gear.\n\n<i><color=#66E0E4FF>VPE - Originium</color></i>",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "VPE - Originium",
+    "modactive": true,
+    "Version": 1
+  },
+  "VPE_Firestorm_Weather_STNL": {
+    "DefName": "VPE_Firestorm_Weather_STNL",
+    "Label": "Firestorm",
+    "Description": "A scorching heat is affecting the area, unroofed items and structures will periodically catch on fire.\n\n<i><color=#66E0E4FF>VPE - Pyromancer</color></i>",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "VPE - Pyromancer",
+    "modactive": true,
+    "Version": 1
+  },
+  "VPE_Oripathic_Dust_Cloud_STNL": {
+    "DefName": "VPE_Oripathic_Dust_Cloud_STNL",
+    "Label": "Oripathic dust cloud",
+    "Description": "A large cloud of Originium dust is covering the area, anyone exposed to it will quickly become infected with Oripathy.\n\n<i><color=#66E0E4FF>VPE - Oripathy</color></i>",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "VPE - Oripathy",
+    "modactive": true,
+    "Version": 1
   }
 }
