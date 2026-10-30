@@ -1,7 +1,13 @@
 {
-  "exportedAt": "2026-10-18T20:04:06.8217807Z",
-  "totalActiveMods": 512,
+  "exportedAt": "2026-10-30T22:23:41.0581365Z",
+  "totalActiveMods": 513,
   "mods": [
+    {
+      "author": "LimitedS",
+      "name": "[1.6] Realistic Human Sounds (Continued)",
+      "steamId": "3497264525",
+      "version": "1.6.5"
+    },
     {
       "author": "Veltaris",
       "name": "[AV] Mechanoid Skins",
@@ -13,6 +19,12 @@
       "name": "[CAP] RICS Personal Storage",
       "steamId": "3790491147",
       "version": "1.0.0"
+    },
+    {
+      "author": "Captolamia",
+      "name": "[CAP] RICS Research Vote",
+      "steamId": "3804630322",
+      "version": "1.1.1"
     },
     {
       "author": "Captolamia",
@@ -123,12 +135,6 @@
       "version": null
     },
     {
-      "author": "XeoNovaDan,  Jelly",
-      "name": "[XND] Proper Shotguns (Continued)",
-      "steamId": "2584374906",
-      "version": null
-    },
-    {
       "author": "Echo Foxtrot",
       "name": "Acceptable Barracks",
       "steamId": "2630967456",
@@ -168,7 +174,7 @@
       "author": "Mlie",
       "name": "All Memories Fade",
       "steamId": "2800155563",
-      "version": "1.6.0"
+      "version": "1.7.0"
     },
     {
       "author": "Nina.Goblin",
@@ -291,6 +297,12 @@
       "version": null
     },
     {
+      "author": "Bambaryla,  Pesky,  KylarZ,  Samael Gray",
+      "name": "Armors For All Post-Medieval Tech Levels",
+      "steamId": "3787547731",
+      "version": null
+    },
+    {
       "author": "Myf",
       "name": "Ars Mythica - Lightseeker",
       "steamId": "3068154233",
@@ -306,12 +318,18 @@
       "author": "ZIOM",
       "name": "Arsenal - Core",
       "steamId": "3807049445",
-      "version": "1.4.0"
+      "version": "1.5.1"
     },
     {
       "author": "ZIOM",
       "name": "Arsenal - France Weapon Pack",
       "steamId": "3819542973",
+      "version": "1.0.0"
+    },
+    {
+      "author": "ZIOM",
+      "name": "Arsenal - Japan Weapon Pack",
+      "steamId": "3824397971",
       "version": "1.0.0"
     },
     {
@@ -471,6 +489,12 @@
       "version": null
     },
     {
+      "author": "Senilia",
+      "name": "Bullet Sounds",
+      "steamId": "3806470380",
+      "version": null
+    },
+    {
       "author": "Olli",
       "name": "Butter++",
       "steamId": "3643170015",
@@ -486,7 +510,7 @@
       "author": "busted_bunny",
       "name": "Capture Them (Continued)",
       "steamId": "3255137581",
-      "version": "1.6.0"
+      "version": "1.7.0"
     },
     {
       "author": "Bean",
@@ -543,7 +567,7 @@
       "version": null
     },
     {
-      "author": "Captain Muscles (Original), Khobs, Kat, sklmqaq0991 (Chinese Translation)",
+      "author": "Captain Muscles (Original), Khobs, Kat, Mr. Wolf (摄魂狼) (Chinese)",
       "name": "Chill the Fork Out",
       "steamId": "3523235444",
       "version": null
@@ -570,7 +594,7 @@
       "author": "Aelanna",
       "name": "Cleaning Speed",
       "steamId": "2748222814",
-      "version": "1.3.0"
+      "version": "1.4.0"
     },
     {
       "author": "CrashM",
@@ -648,7 +672,7 @@
       "author": "Alias",
       "name": "De-generalize Work",
       "steamId": "2011655761",
-      "version": "2.0.0"
+      "version": "2.0.1"
     },
     {
       "author": "senseless fearful",
@@ -690,12 +714,6 @@
       "author": "gguake",
       "name": "Do Something for Idle",
       "steamId": "1896806569",
-      "version": null
-    },
-    {
-      "author": "Captain Muscles (Nathan Harbour),  Kat",
-      "name": "Do Your F****** Research",
-      "steamId": "3523205869",
       "version": null
     },
     {
@@ -744,7 +762,7 @@
       "author": "Daniel",
       "name": "Dress for the Weather (Continued)",
       "steamId": "3607724833",
-      "version": "1.6.5"
+      "version": "1.7.0"
     },
     {
       "author": "Heather Athebyne",
@@ -774,7 +792,7 @@
       "author": "Dubwise",
       "name": "Dubs Mint Menus",
       "steamId": "1446523594",
-      "version": "1.3.1691"
+      "version": "1.3.1704"
     },
     {
       "author": "Dubwise",
@@ -786,7 +804,7 @@
       "author": "Dubwise",
       "name": "Dubs Rimatomics",
       "steamId": "1127530465",
-      "version": "1.7.3976"
+      "version": "1.7.3986"
     },
     {
       "author": "Dubwise",
@@ -984,7 +1002,13 @@
       "author": "Captain Muscles (Nathan Harbour)",
       "name": "Grab Your Tool! (Continued)",
       "steamId": "2947023388",
-      "version": "1.6.1"
+      "version": "1.7.0"
+    },
+    {
+      "author": "octomarde",
+      "name": "Grave Fertility & Memorials",
+      "steamId": "3825799966",
+      "version": "1.2.0"
     },
     {
       "author": "Kilo",
@@ -1134,7 +1158,7 @@
       "author": "Mlie",
       "name": "Just Put It Over There",
       "steamId": "2856471776",
-      "version": "1.6.1"
+      "version": "1.7.0"
     },
     {
       "author": "Ancot",
@@ -1188,13 +1212,13 @@
       "author": "Mlie",
       "name": "Live With The Pain",
       "steamId": "2659985388",
-      "version": "1.6.2"
+      "version": "1.7.0"
     },
     {
       "author": "ilyvion",
       "name": "Loading Progress",
       "steamId": "3535481557",
-      "version": "0.20.0"
+      "version": "0.21.0"
     },
     {
       "author": "Nekoemi, zed_0xff",
@@ -1281,34 +1305,10 @@
       "version": "1.6.8"
     },
     {
-      "author": "Astryl",
-      "name": "Modern Empire Tab",
-      "steamId": "3748548815",
-      "version": null
-    },
-    {
-      "author": "Astryl",
-      "name": "Modern Faction Menu",
-      "steamId": "3742926690",
-      "version": null
-    },
-    {
-      "author": "astryl",
-      "name": "Modern Needs Tab",
-      "steamId": "3743615382",
-      "version": null
-    },
-    {
       "author": "astryl",
       "name": "Modern Notifications",
       "steamId": "3752932665",
       "version": "1.7.1"
-    },
-    {
-      "author": "astryl",
-      "name": "Modern Psycasts UI",
-      "steamId": "3745137736",
-      "version": "1.2.2"
     },
     {
       "author": "CloakerM8,  Halituis Amaricanous",
@@ -1414,7 +1414,7 @@
     },
     {
       "author": "Nina.Goblin",
-      "name": "No One Left Behind (1.6)",
+      "name": "No One Left Behind",
       "steamId": "3536586707",
       "version": null
     },
@@ -1428,7 +1428,7 @@
       "author": "Mlie",
       "name": "No Version Warning",
       "steamId": "2599504692",
-      "version": "1.6.116"
+      "version": "1.7.0"
     },
     {
       "author": "Loregret",
@@ -1452,7 +1452,7 @@
       "author": "busted_bunny",
       "name": "Not This One (Continued)",
       "steamId": "3414504399",
-      "version": "1.6.0"
+      "version": "1.7.0"
     },
     {
       "author": "Fuu Chan",
@@ -1518,7 +1518,7 @@
       "author": "Scherub",
       "name": "Planning Extended",
       "steamId": "2877392159",
-      "version": "1.18.0"
+      "version": "1.19.1"
     },
     {
       "author": "Swiety Judasz",
@@ -1560,7 +1560,7 @@
       "author": "Mlie",
       "name": "Prisoners Dont Have Keys",
       "steamId": "2595360307",
-      "version": "1.6.1"
+      "version": "1.7.0"
     },
     {
       "author": "Zero",
@@ -1605,12 +1605,6 @@
       "version": null
     },
     {
-      "author": "LimitedS",
-      "name": "Realistic Human Sounds (Continued)",
-      "steamId": "3497264525",
-      "version": "1.6.4"
-    },
-    {
       "author": "Verniy709",
       "name": "Realistic Humansounds HAR Patch",
       "steamId": "2505010072",
@@ -1620,13 +1614,19 @@
       "author": "Helixien,  Oracle of Thessia",
       "name": "ReBuild: Doors and Corners",
       "steamId": "3262718980",
-      "version": "1.5-Miller-rev1"
+      "version": "1.5-Miller-rev2"
     },
     {
       "author": "Zaljerem",
       "name": "Red Alert! (Continued)",
       "steamId": "3559280714",
-      "version": "1.0.7"
+      "version": "1.0.8"
+    },
+    {
+      "author": "bean",
+      "name": "Red Army (Continued)",
+      "steamId": "2471982147",
+      "version": "1.7.0"
     },
     {
       "author": "StockSounds",
@@ -1656,7 +1656,7 @@
       "author": "sumghai,  Dubwise",
       "name": "Replimat",
       "steamId": "1715402900",
-      "version": "1.6.4"
+      "version": "1.7.0"
     },
     {
       "author": "PeteTimesSix",
@@ -1666,8 +1666,8 @@
     },
     {
       "author": "CharlotteRGB",
-      "name": "RGBmods Autism",
-      "steamId": "3549643478",
+      "name": "RGBmods Autism+",
+      "steamId": "3553372790",
       "version": null
     },
     {
@@ -1728,7 +1728,7 @@
       "author": "Dubwise",
       "name": "Rimefeller",
       "steamId": "1321849735",
-      "version": "1.2.2077"
+      "version": "1.2.2086"
     },
     {
       "author": "Jaxe",
@@ -1860,7 +1860,7 @@
       "author": "Zaljerem",
       "name": "Simple FX: Shinies (Continued)",
       "steamId": "3266722212",
-      "version": "1.0.7"
+      "version": "1.0.8"
     },
     {
       "author": "Owlchemist,  Mlie",
@@ -1920,13 +1920,13 @@
       "author": "legodude17",
       "name": "Smarter Deconstruction and Mining (Continued)",
       "steamId": "3261302741",
-      "version": "1.6.1"
+      "version": "1.7.0"
     },
     {
       "author": "Mlie",
       "name": "Smarter Visitors",
       "steamId": "3012491521",
-      "version": "1.6.2"
+      "version": "1.7.0"
     },
     {
       "author": "Fozzy",
@@ -2016,7 +2016,7 @@
       "author": "ToyWalrus",
       "name": "Sun Lamp+ (Continued)",
       "steamId": "3009774333",
-      "version": "1.6.0"
+      "version": "1.7.0"
     },
     {
       "author": "Neronix17",
@@ -2082,6 +2082,18 @@
       "author": "Uuugggg",
       "name": "Thick Armor - Continued",
       "steamId": "3531630021",
+      "version": null
+    },
+    {
+      "author": "asunib",
+      "name": "Thoughtful Mechs",
+      "steamId": "3827263754",
+      "version": null
+    },
+    {
+      "author": "Rosel",
+      "name": "Threat Points Per Incident",
+      "steamId": "3822147318",
       "version": null
     },
     {
@@ -2997,12 +3009,6 @@
       "version": null
     },
     {
-      "author": "いのしし_3",
-      "name": "Weapon Sounds Overhaul",
-      "steamId": "2147296730",
-      "version": null
-    },
-    {
       "author": "Epicguru (James B)",
       "name": "What's That Mod",
       "steamId": "2258431182",
@@ -3058,8 +3064,8 @@
     },
     {
       "author": "YAYO,  Soky",
-      "name": "Yayo's Animation (Continued)",
-      "steamId": "2877292196",
+      "name": "Yayo Animation 1.7 + Tick Fix",
+      "steamId": "3821140192",
       "version": null
     },
     {

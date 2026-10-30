@@ -3246,7 +3246,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "RGBmods_Autistic_GeniusOutdoors_0": {
@@ -3274,7 +3274,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "RGBmods_Autistic_GoodArtistic_0": {
@@ -3302,7 +3302,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "RGBmods_Autistic_GoodConstruct_0": {
@@ -3330,7 +3330,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "RGBmods_Autistic_GoodSocial_0": {
@@ -3358,7 +3358,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "RGBmods_Autistic_NeutralMining_0": {
@@ -3386,7 +3386,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "RGBmods_Autistic_NeutralCook_0": {
@@ -3414,7 +3414,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "RGBmods_Autistic_BadPlants_0": {
@@ -3441,7 +3441,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "RGBmods_Autistic_BadAnimals_0": {
@@ -3468,7 +3468,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "RGBmods_Autistic_BadMedical_0": {
@@ -3495,7 +3495,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "RGBmods_Autistic_TerribleNoWork_0": {
@@ -3525,7 +3525,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "RGBmods_Autistic_TerribleMoody_0": {
@@ -3559,7 +3559,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism+",
-    "modactive": false,
+    "modactive": true,
     "Version": 1
   },
   "VME_Elder_0": {
@@ -10651,7 +10651,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "RGBmods Autism",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   }
 }
