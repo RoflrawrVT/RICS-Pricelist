@@ -848,7 +848,7 @@
   "Kiiro_Race": {
     "DisplayName": "kiiro race",
     "Enabled": true,
-    "ModActive": true,
+    "ModActive": false,
     "BasePrice": 1800,
     "MinAge": 16,
     "MaxAge": 65,

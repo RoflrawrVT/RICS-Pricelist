@@ -92353,7 +92353,7 @@
       "BasePrice": 12000,
       "Category": "Misc",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "ComponentArchoDrone": {
       "DefName": "ComponentArchoDrone",
@@ -93673,7 +93673,7 @@
       "BasePrice": 15,
       "Category": "Meals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "VCE_Norimaki": {
       "DefName": "VCE_Norimaki",
@@ -93688,7 +93688,7 @@
       "BasePrice": 15,
       "Category": "Meals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "VCE_Uramaki": {
       "DefName": "VCE_Uramaki",
@@ -93703,7 +93703,7 @@
       "BasePrice": 20,
       "Category": "Meals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "VCE_Nigiri": {
       "DefName": "VCE_Nigiri",
@@ -93718,7 +93718,7 @@
       "BasePrice": 20,
       "Category": "Meals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "VCE_Temaki": {
       "DefName": "VCE_Temaki",
@@ -93733,7 +93733,7 @@
       "BasePrice": 40,
       "Category": "Meals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "VCE_Futomaki": {
       "DefName": "VCE_Futomaki",
@@ -93748,7 +93748,7 @@
       "BasePrice": 40,
       "Category": "Meals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "VCE_Gunkanmaki": {
       "DefName": "VCE_Gunkanmaki",
@@ -93763,7 +93763,7 @@
       "BasePrice": 70,
       "Category": "Meals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "VCE_Oshizushi": {
       "DefName": "VCE_Oshizushi",
@@ -93778,7 +93778,7 @@
       "BasePrice": 70,
       "Category": "Meals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "VFEC_Opium": {
       "DefName": "VFEC_Opium",
@@ -107998,7 +107998,7 @@
       "BasePrice": 2435,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ArrayHeadset": {
       "DefName": "Kiiro_ArrayHeadset",
@@ -108013,7 +108013,7 @@
       "BasePrice": 360,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_AirwireHeadset": {
       "DefName": "Kiiro_AirwireHeadset",
@@ -108028,7 +108028,7 @@
       "BasePrice": 230,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PackControl": {
       "DefName": "Kiiro_PackControl",
@@ -108043,7 +108043,7 @@
       "BasePrice": 465,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PackBandwidth": {
       "DefName": "Kiiro_PackBandwidth",
@@ -108058,7 +108058,7 @@
       "BasePrice": 1365,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_BabyCatTreat": {
       "DefName": "Kiiro_BabyCatTreat",
@@ -108073,7 +108073,7 @@
       "BasePrice": 1,
       "Category": "Foods",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PaperFoldingPendantCross": {
       "DefName": "Kiiro_PaperFoldingPendantCross",
@@ -108088,7 +108088,7 @@
       "BasePrice": 55,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PackJump": {
       "DefName": "Kiiro_PackJump",
@@ -108103,7 +108103,7 @@
       "BasePrice": 455,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_LowShieldPack": {
       "DefName": "Kiiro_LowShieldPack",
@@ -108118,7 +108118,7 @@
       "BasePrice": 425,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ArcShieldBelt": {
       "DefName": "Kiiro_ArcShieldBelt",
@@ -108133,7 +108133,7 @@
       "BasePrice": 1495,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MaidDressI": {
       "DefName": "Kiiro_MaidDressI",
@@ -108148,7 +108148,7 @@
       "BasePrice": 575,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MaidCapI": {
       "DefName": "Kiiro_MaidCapI",
@@ -108163,7 +108163,7 @@
       "BasePrice": 170,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MaidDressII": {
       "DefName": "Kiiro_MaidDressII",
@@ -108178,7 +108178,7 @@
       "BasePrice": 575,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MaidCapII": {
       "DefName": "Kiiro_MaidCapII",
@@ -108193,7 +108193,7 @@
       "BasePrice": 170,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MaidDressIII": {
       "DefName": "Kiiro_MaidDressIII",
@@ -108208,7 +108208,7 @@
       "BasePrice": 575,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MaidCapIII": {
       "DefName": "Kiiro_MaidCapIII",
@@ -108223,7 +108223,7 @@
       "BasePrice": 170,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MaidDressIV": {
       "DefName": "Kiiro_MaidDressIV",
@@ -108238,7 +108238,7 @@
       "BasePrice": 575,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MaidCapIV": {
       "DefName": "Kiiro_MaidCapIV",
@@ -108253,7 +108253,7 @@
       "BasePrice": 170,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MaidDressV": {
       "DefName": "Kiiro_MaidDressV",
@@ -108268,7 +108268,7 @@
       "BasePrice": 575,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MessengerBag": {
       "DefName": "Kiiro_MessengerBag",
@@ -108283,7 +108283,7 @@
       "BasePrice": 82,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_BackBag": {
       "DefName": "Kiiro_BackBag",
@@ -108298,7 +108298,7 @@
       "BasePrice": 152,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PacksackBag": {
       "DefName": "Kiiro_PacksackBag",
@@ -108313,7 +108313,7 @@
       "BasePrice": 198,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Scarf": {
       "DefName": "Kiiro_Scarf",
@@ -108328,7 +108328,7 @@
       "BasePrice": 57,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SimpleLeatherArmor": {
       "DefName": "Kiiro_SimpleLeatherArmor",
@@ -108343,7 +108343,7 @@
       "BasePrice": 114,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ChestPlate": {
       "DefName": "Kiiro_ChestPlate",
@@ -108358,7 +108358,7 @@
       "BasePrice": 172,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_LoadCarrier": {
       "DefName": "Kiiro_LoadCarrier",
@@ -108373,7 +108373,7 @@
       "BasePrice": 640,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_TShirt": {
       "DefName": "Kiiro_TShirt",
@@ -108388,7 +108388,7 @@
       "BasePrice": 92,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_TShirtShort": {
       "DefName": "Kiiro_TShirtShort",
@@ -108403,7 +108403,7 @@
       "BasePrice": 92,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Waistcoat": {
       "DefName": "Kiiro_Waistcoat",
@@ -108418,7 +108418,7 @@
       "BasePrice": 92,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SailorSuit": {
       "DefName": "Kiiro_SailorSuit",
@@ -108433,7 +108433,7 @@
       "BasePrice": 115,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SailorSuitII": {
       "DefName": "Kiiro_SailorSuitII",
@@ -108448,7 +108448,7 @@
       "BasePrice": 115,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Hoodie": {
       "DefName": "Kiiro_Hoodie",
@@ -108463,7 +108463,7 @@
       "BasePrice": 130,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_RunningShirt": {
       "DefName": "Kiiro_RunningShirt",
@@ -108478,7 +108478,7 @@
       "BasePrice": 130,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_KnittedSweater": {
       "DefName": "Kiiro_KnittedSweater",
@@ -108493,7 +108493,7 @@
       "BasePrice": 130,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_WorkerShirt": {
       "DefName": "Kiiro_WorkerShirt",
@@ -108508,7 +108508,7 @@
       "BasePrice": 130,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_LaceDress": {
       "DefName": "Kiiro_LaceDress",
@@ -108523,7 +108523,7 @@
       "BasePrice": 205,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_LaceDressShort": {
       "DefName": "Kiiro_LaceDressShort",
@@ -108538,7 +108538,7 @@
       "BasePrice": 200,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_GardenerDress": {
       "DefName": "Kiiro_GardenerDress",
@@ -108553,7 +108553,7 @@
       "BasePrice": 200,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_CasualDress": {
       "DefName": "Kiiro_CasualDress",
@@ -108568,7 +108568,7 @@
       "BasePrice": 200,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SuspenderTrousers": {
       "DefName": "Kiiro_SuspenderTrousers",
@@ -108583,7 +108583,7 @@
       "BasePrice": 200,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_HighWaistedDress": {
       "DefName": "Kiiro_HighWaistedDress",
@@ -108598,7 +108598,7 @@
       "BasePrice": 205,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Stealth": {
       "DefName": "Kiiro_Stealth",
@@ -108613,7 +108613,7 @@
       "BasePrice": 990,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_StealthII": {
       "DefName": "Kiiro_StealthII",
@@ -108628,7 +108628,7 @@
       "BasePrice": 990,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_GuerrillaUniform": {
       "DefName": "Kiiro_GuerrillaUniform",
@@ -108643,7 +108643,7 @@
       "BasePrice": 245,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_DressUniform": {
       "DefName": "Kiiro_DressUniform",
@@ -108658,7 +108658,7 @@
       "BasePrice": 410,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ValorArmor": {
       "DefName": "Kiiro_ValorArmor",
@@ -108673,7 +108673,7 @@
       "BasePrice": 495,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_BlackRibbon": {
       "DefName": "Kiiro_BlackRibbon",
@@ -108688,7 +108688,7 @@
       "BasePrice": 56,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_HairBand": {
       "DefName": "Kiiro_HairBand",
@@ -108703,7 +108703,7 @@
       "BasePrice": 56,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_BlackMask": {
       "DefName": "Kiiro_BlackMask",
@@ -108718,7 +108718,7 @@
       "BasePrice": 53,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_GasMask": {
       "DefName": "Kiiro_GasMask",
@@ -108733,7 +108733,7 @@
       "BasePrice": 275,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_BowHairtieFront": {
       "DefName": "Kiiro_BowHairtieFront",
@@ -108748,7 +108748,7 @@
       "BasePrice": 56,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_BigBowHairtieFront": {
       "DefName": "Kiiro_BigBowHairtieFront",
@@ -108763,7 +108763,7 @@
       "BasePrice": 78,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Melonik": {
       "DefName": "Kiiro_Melonik",
@@ -108778,7 +108778,7 @@
       "BasePrice": 164,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_GraduationCap": {
       "DefName": "Kiiro_GraduationCap",
@@ -108793,7 +108793,7 @@
       "BasePrice": 164,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SunHatGauze": {
       "DefName": "Kiiro_SunHatGauze",
@@ -108808,7 +108808,7 @@
       "BasePrice": 110,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_WinterHats": {
       "DefName": "Kiiro_WinterHats",
@@ -108823,7 +108823,7 @@
       "BasePrice": 165,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Beret": {
       "DefName": "Kiiro_Beret",
@@ -108838,7 +108838,7 @@
       "BasePrice": 162,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SingleGlass": {
       "DefName": "Kiiro_SingleGlass",
@@ -108853,7 +108853,7 @@
       "BasePrice": 79,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Glasses": {
       "DefName": "Kiiro_Glasses",
@@ -108868,7 +108868,7 @@
       "BasePrice": 91,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_RainHat": {
       "DefName": "Kiiro_RainHat",
@@ -108883,7 +108883,7 @@
       "BasePrice": 320,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MinerHat": {
       "DefName": "Kiiro_MinerHat",
@@ -108898,7 +108898,7 @@
       "BasePrice": 149,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "KiiroKid_SchoolCap": {
       "DefName": "KiiroKid_SchoolCap",
@@ -108913,7 +108913,7 @@
       "BasePrice": 93,
       "Category": "Children's Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Goggle": {
       "DefName": "Kiiro_Goggle",
@@ -108928,7 +108928,7 @@
       "BasePrice": 128,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_GoggleII": {
       "DefName": "Kiiro_GoggleII",
@@ -108943,7 +108943,7 @@
       "BasePrice": 128,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MilitaryHelmet": {
       "DefName": "Kiiro_MilitaryHelmet",
@@ -108958,7 +108958,7 @@
       "BasePrice": 153,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MilitaryHelmetII": {
       "DefName": "Kiiro_MilitaryHelmetII",
@@ -108973,7 +108973,7 @@
       "BasePrice": 153,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MilitaryHelmetMedic": {
       "DefName": "Kiiro_MilitaryHelmetMedic",
@@ -108988,7 +108988,7 @@
       "BasePrice": 153,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PhantomHood": {
       "DefName": "Kiiro_PhantomHood",
@@ -109003,7 +109003,7 @@
       "BasePrice": 370,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_CounterScarf": {
       "DefName": "Kiiro_CounterScarf",
@@ -109018,7 +109018,7 @@
       "BasePrice": 370,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ValorTiara": {
       "DefName": "Kiiro_ValorTiara",
@@ -109033,7 +109033,7 @@
       "BasePrice": 2070,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_HeadclothI": {
       "DefName": "Kiiro_HeadclothI",
@@ -109048,7 +109048,7 @@
       "BasePrice": 139,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MelonikWideEdge": {
       "DefName": "Kiiro_MelonikWideEdge",
@@ -109063,7 +109063,7 @@
       "BasePrice": 250,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SideBowknot": {
       "DefName": "Kiiro_SideBowknot",
@@ -109078,7 +109078,7 @@
       "BasePrice": 139,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_TieHeadbond": {
       "DefName": "Kiiro_TieHeadbond",
@@ -109093,7 +109093,7 @@
       "BasePrice": 99,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_HotPant": {
       "DefName": "Kiiro_HotPant",
@@ -109108,7 +109108,7 @@
       "BasePrice": 82,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ShortDressII": {
       "DefName": "Kiiro_ShortDressII",
@@ -109123,7 +109123,7 @@
       "BasePrice": 82,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_LongSkirt": {
       "DefName": "Kiiro_LongSkirt",
@@ -109138,7 +109138,7 @@
       "BasePrice": 133,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Shorts": {
       "DefName": "Kiiro_Shorts",
@@ -109153,7 +109153,7 @@
       "BasePrice": 97,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ShortDress": {
       "DefName": "Kiiro_ShortDress",
@@ -109168,7 +109168,7 @@
       "BasePrice": 97,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_DarkSkirt": {
       "DefName": "Kiiro_DarkSkirt",
@@ -109183,7 +109183,7 @@
       "BasePrice": 148,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SimpleCape": {
       "DefName": "Kiiro_SimpleCape",
@@ -109198,7 +109198,7 @@
       "BasePrice": 149,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_LeisureCoat": {
       "DefName": "Kiiro_LeisureCoat",
@@ -109213,7 +109213,7 @@
       "BasePrice": 240,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_WinterRobe": {
       "DefName": "Kiiro_WinterRobe",
@@ -109228,7 +109228,7 @@
       "BasePrice": 360,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_WhiteGown": {
       "DefName": "Kiiro_WhiteGown",
@@ -109243,7 +109243,7 @@
       "BasePrice": 240,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_GraduationGown": {
       "DefName": "Kiiro_GraduationGown",
@@ -109258,7 +109258,7 @@
       "BasePrice": 340,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PhantomCloak": {
       "DefName": "Kiiro_PhantomCloak",
@@ -109273,7 +109273,7 @@
       "BasePrice": 820,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SimpleUnderwear": {
       "DefName": "Kiiro_SimpleUnderwear",
@@ -109288,7 +109288,7 @@
       "BasePrice": 46,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SimpleCoat": {
       "DefName": "Kiiro_SimpleCoat",
@@ -109303,7 +109303,7 @@
       "BasePrice": 135,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Penance": {
       "DefName": "Kiiro_Penance",
@@ -109318,7 +109318,7 @@
       "BasePrice": 800,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MintHeadwear": {
       "DefName": "Kiiro_MintHeadwear",
@@ -109333,7 +109333,7 @@
       "BasePrice": 142,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MintDress": {
       "DefName": "Kiiro_MintDress",
@@ -109348,7 +109348,7 @@
       "BasePrice": 445,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_NoelleHat": {
       "DefName": "Kiiro_NoelleHat",
@@ -109363,7 +109363,7 @@
       "BasePrice": 102,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_NoelleDress": {
       "DefName": "Kiiro_NoelleDress",
@@ -109378,7 +109378,7 @@
       "BasePrice": 815,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Pantynose_Black": {
       "DefName": "Kiiro_Pantynose_Black",
@@ -109393,7 +109393,7 @@
       "BasePrice": 63,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Pantynose_White": {
       "DefName": "Kiiro_Pantynose_White",
@@ -109408,7 +109408,7 @@
       "BasePrice": 63,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Stocking_Black": {
       "DefName": "Kiiro_Stocking_Black",
@@ -109423,7 +109423,7 @@
       "BasePrice": 63,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Stocking_White": {
       "DefName": "Kiiro_Stocking_White",
@@ -109438,7 +109438,7 @@
       "BasePrice": 63,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Underwear_Normal": {
       "DefName": "Kiiro_Underwear_Normal",
@@ -109453,7 +109453,7 @@
       "BasePrice": 63,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_HandWarmer": {
       "DefName": "Kiiro_HandWarmer",
@@ -109468,7 +109468,7 @@
       "BasePrice": 72,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_CoolSleeves": {
       "DefName": "Kiiro_CoolSleeves",
@@ -109483,7 +109483,7 @@
       "BasePrice": 72,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Woundplast": {
       "DefName": "Kiiro_Woundplast",
@@ -109498,7 +109498,7 @@
       "BasePrice": 33,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_CatmintPerfume": {
       "DefName": "Kiiro_CatmintPerfume",
@@ -109513,7 +109513,7 @@
       "BasePrice": 150,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PaperFoldingPendantStar": {
       "DefName": "Kiiro_PaperFoldingPendantStar",
@@ -109528,7 +109528,7 @@
       "BasePrice": 55,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PaperFoldingPendantHeart": {
       "DefName": "Kiiro_PaperFoldingPendantHeart",
@@ -109543,7 +109543,7 @@
       "BasePrice": 55,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Apparel_ThrowingKnives": {
       "DefName": "Kiiro_Apparel_ThrowingKnives",
@@ -109558,7 +109558,7 @@
       "BasePrice": 69,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Apparel_ThrowingCrossKnives": {
       "DefName": "Kiiro_Apparel_ThrowingCrossKnives",
@@ -109573,7 +109573,7 @@
       "BasePrice": 79,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Apparel_DorsalCrossbow": {
       "DefName": "Kiiro_Apparel_DorsalCrossbow",
@@ -109588,7 +109588,7 @@
       "BasePrice": 205,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Apparel_ChainAttacker": {
       "DefName": "Kiiro_Apparel_ChainAttacker",
@@ -109603,7 +109603,7 @@
       "BasePrice": 128,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Apparel_PoisonBottleParalytic": {
       "DefName": "Kiiro_Apparel_PoisonBottleParalytic",
@@ -109618,7 +109618,7 @@
       "BasePrice": 112,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Apparel_GrenadeFrag": {
       "DefName": "Kiiro_Apparel_GrenadeFrag",
@@ -109633,7 +109633,7 @@
       "BasePrice": 245,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Apparel_GrenadeSmoke": {
       "DefName": "Kiiro_Apparel_GrenadeSmoke",
@@ -109648,7 +109648,7 @@
       "BasePrice": 230,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Apparel_GrenadeFlash": {
       "DefName": "Kiiro_Apparel_GrenadeFlash",
@@ -109663,7 +109663,7 @@
       "BasePrice": 230,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Apparel_PT_RPG": {
       "DefName": "Kiiro_Apparel_PT_RPG",
@@ -109678,7 +109678,7 @@
       "BasePrice": 1785,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_AutoCrossBowPack": {
       "DefName": "Kiiro_AutoCrossBowPack",
@@ -109693,7 +109693,7 @@
       "BasePrice": 210,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_AutoCrossBowIIPack": {
       "DefName": "Kiiro_AutoCrossBowIIPack",
@@ -109708,7 +109708,7 @@
       "BasePrice": 210,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_AutoEMPLauncherPack": {
       "DefName": "Kiiro_AutoEMPLauncherPack",
@@ -109723,7 +109723,7 @@
       "BasePrice": 930,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_AutoHE_FRAGLauncherPack": {
       "DefName": "Kiiro_AutoHE_FRAGLauncherPack",
@@ -109738,7 +109738,7 @@
       "BasePrice": 930,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_AutoSmokeLauncherPack": {
       "DefName": "Kiiro_AutoSmokeLauncherPack",
@@ -109753,7 +109753,7 @@
       "BasePrice": 930,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_VacsuitHelmet": {
       "DefName": "Kiiro_VacsuitHelmet",
@@ -109768,7 +109768,7 @@
       "BasePrice": 320,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Vacsuit": {
       "DefName": "Kiiro_Vacsuit",
@@ -109783,7 +109783,7 @@
       "BasePrice": 665,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_OxygenTank": {
       "DefName": "Kiiro_OxygenTank",
@@ -109798,7 +109798,7 @@
       "BasePrice": 235,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SmokePopBelt": {
       "DefName": "Kiiro_SmokePopBelt",
@@ -109813,7 +109813,7 @@
       "BasePrice": 167,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_FirefoamPopPack": {
       "DefName": "Kiiro_FirefoamPopPack",
@@ -109828,7 +109828,7 @@
       "BasePrice": 144,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ShieldBelt": {
       "DefName": "Kiiro_ShieldBelt",
@@ -109843,7 +109843,7 @@
       "BasePrice": 395,
       "Category": "Apparel",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SchizonepetaMedicalPill": {
       "DefName": "Kiiro_SchizonepetaMedicalPill",
@@ -109858,7 +109858,7 @@
       "BasePrice": 12,
       "Category": "Drugs",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ArtificialTail": {
       "DefName": "Kiiro_ArtificialTail",
@@ -109873,7 +109873,7 @@
       "BasePrice": 87,
       "Category": "Prosthetic",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_BionicTail": {
       "DefName": "Kiiro_BionicTail",
@@ -109888,7 +109888,7 @@
       "BasePrice": 815,
       "Category": "Bionic",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PaperArt": {
       "DefName": "Kiiro_PaperArt",
@@ -109903,7 +109903,7 @@
       "BasePrice": 107,
       "Category": "Art",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_CatmintCenser": {
       "DefName": "Kiiro_CatmintCenser",
@@ -109918,7 +109918,7 @@
       "BasePrice": 275,
       "Category": "Furniture",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_TailoringBench": {
       "DefName": "Kiiro_TailoringBench",
@@ -109933,7 +109933,7 @@
       "BasePrice": 340,
       "Category": "Production",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_HandleTailoringBench": {
       "DefName": "Kiiro_HandleTailoringBench",
@@ -109948,7 +109948,7 @@
       "BasePrice": 330,
       "Category": "Production",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_FueledSmithy": {
       "DefName": "Kiiro_FueledSmithy",
@@ -109963,7 +109963,7 @@
       "BasePrice": 295,
       "Category": "Production",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ElectricSmithy": {
       "DefName": "Kiiro_ElectricSmithy",
@@ -109978,7 +109978,7 @@
       "BasePrice": 360,
       "Category": "Production",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MachiningBench": {
       "DefName": "Kiiro_MachiningBench",
@@ -109993,7 +109993,7 @@
       "BasePrice": 335,
       "Category": "Production",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PaperMakingBench": {
       "DefName": "Kiiro_PaperMakingBench",
@@ -110008,7 +110008,7 @@
       "BasePrice": 460,
       "Category": "Production",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PaperArtBench": {
       "DefName": "Kiiro_PaperArtBench",
@@ -110023,7 +110023,7 @@
       "BasePrice": 188,
       "Category": "Production",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "KiiroTurret_PT_HMG": {
       "DefName": "KiiroTurret_PT_HMG",
@@ -110038,7 +110038,7 @@
       "BasePrice": 4165,
       "Category": "Security",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_CannedCatFood": {
       "DefName": "Kiiro_CannedCatFood",
@@ -110053,7 +110053,7 @@
       "BasePrice": 15,
       "Category": "Meals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_CannedMintedCatFood": {
       "DefName": "Kiiro_CannedMintedCatFood",
@@ -110068,7 +110068,7 @@
       "BasePrice": 15,
       "Category": "Meals",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_MixMedicineHerbal": {
       "DefName": "Kiiro_MixMedicineHerbal",
@@ -110083,7 +110083,7 @@
       "BasePrice": 14,
       "Category": "Medicine",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Nepetalactone": {
       "DefName": "Kiiro_Nepetalactone",
@@ -110098,7 +110098,7 @@
       "BasePrice": 10,
       "Category": "Manufactured",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Paper": {
       "DefName": "Kiiro_Paper",
@@ -110113,7 +110113,7 @@
       "BasePrice": 5,
       "Category": "Manufactured",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PT_HMGAmmo": {
       "DefName": "Kiiro_PT_HMGAmmo",
@@ -110128,7 +110128,7 @@
       "BasePrice": 50,
       "Category": "Manufactured",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Shell_Flare": {
       "DefName": "Shell_Flare",
@@ -110143,7 +110143,7 @@
       "BasePrice": 55,
       "Category": "Mortar shells",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_SchizonepetaLeaf": {
       "DefName": "Kiiro_SchizonepetaLeaf",
@@ -110158,7 +110158,7 @@
       "BasePrice": 1,
       "Category": "Plant matter",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_GrenadeFrag": {
       "DefName": "Kiiro_GrenadeFrag",
@@ -110173,7 +110173,7 @@
       "BasePrice": 200,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_GrenadeSmoke": {
       "DefName": "Kiiro_GrenadeSmoke",
@@ -110188,7 +110188,7 @@
       "BasePrice": 182,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_GrenadeFlash": {
       "DefName": "Kiiro_GrenadeFlash",
@@ -110203,7 +110203,7 @@
       "BasePrice": 183,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PhantomDagger": {
       "DefName": "Kiiro_PhantomDagger",
@@ -110218,7 +110218,7 @@
       "BasePrice": 520,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Claw": {
       "DefName": "Kiiro_Claw",
@@ -110233,7 +110233,7 @@
       "BasePrice": 695,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_TRWeapon_Rifle": {
       "DefName": "Kiiro_TRWeapon_Rifle",
@@ -110248,7 +110248,7 @@
       "BasePrice": 295,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_TRWeapon_RifleII": {
       "DefName": "Kiiro_TRWeapon_RifleII",
@@ -110263,7 +110263,7 @@
       "BasePrice": 320,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_TRWeapon_ShotGun": {
       "DefName": "Kiiro_TRWeapon_ShotGun",
@@ -110278,7 +110278,7 @@
       "BasePrice": 280,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_TRWeapon_SMG": {
       "DefName": "Kiiro_TRWeapon_SMG",
@@ -110293,7 +110293,7 @@
       "BasePrice": 240,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_TRWeapon_LMG": {
       "DefName": "Kiiro_TRWeapon_LMG",
@@ -110308,7 +110308,7 @@
       "BasePrice": 455,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PTWeapon_SMG": {
       "DefName": "Kiiro_PTWeapon_SMG",
@@ -110323,7 +110323,7 @@
       "BasePrice": 1130,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PTWeapon_PrecisionRifle": {
       "DefName": "Kiiro_PTWeapon_PrecisionRifle",
@@ -110338,7 +110338,7 @@
       "BasePrice": 1560,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PTWeapon_SniperRifle": {
       "DefName": "Kiiro_PTWeapon_SniperRifle",
@@ -110353,7 +110353,7 @@
       "BasePrice": 2220,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PTWeapon_LMG": {
       "DefName": "Kiiro_PTWeapon_LMG",
@@ -110368,7 +110368,7 @@
       "BasePrice": 2135,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_PTWeapon_GrenadeLauncher": {
       "DefName": "Kiiro_PTWeapon_GrenadeLauncher",
@@ -110383,7 +110383,7 @@
       "BasePrice": 1815,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Spear": {
       "DefName": "Kiiro_Spear",
@@ -110398,7 +110398,7 @@
       "BasePrice": 175,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_DaggerAxe": {
       "DefName": "Kiiro_DaggerAxe",
@@ -110413,7 +110413,7 @@
       "BasePrice": 195,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_LongHandledBlade": {
       "DefName": "Kiiro_LongHandledBlade",
@@ -110428,7 +110428,7 @@
       "BasePrice": 153,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_TwoHandSword": {
       "DefName": "Kiiro_TwoHandSword",
@@ -110443,7 +110443,7 @@
       "BasePrice": 200,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_RecurveBow": {
       "DefName": "Kiiro_RecurveBow",
@@ -110458,7 +110458,7 @@
       "BasePrice": 103,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_HunterBow": {
       "DefName": "Kiiro_HunterBow",
@@ -110473,7 +110473,7 @@
       "BasePrice": 84,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_LongBow": {
       "DefName": "Kiiro_LongBow",
@@ -110488,7 +110488,7 @@
       "BasePrice": 145,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_CrossBow": {
       "DefName": "Kiiro_CrossBow",
@@ -110503,7 +110503,7 @@
       "BasePrice": 182,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_RepeatingCrossbow": {
       "DefName": "Kiiro_RepeatingCrossbow",
@@ -110518,7 +110518,7 @@
       "BasePrice": 230,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ThrowingKnife": {
       "DefName": "Kiiro_ThrowingKnife",
@@ -110533,7 +110533,7 @@
       "BasePrice": 67,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ThrowingCrossKnives": {
       "DefName": "Kiiro_ThrowingCrossKnives",
@@ -110548,7 +110548,7 @@
       "BasePrice": 76,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_BlowGun": {
       "DefName": "Kiiro_BlowGun",
@@ -110563,7 +110563,7 @@
       "BasePrice": 104,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_ValorSabre": {
       "DefName": "Kiiro_ValorSabre",
@@ -110578,7 +110578,7 @@
       "BasePrice": 2800,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Pickaxe": {
       "DefName": "Kiiro_Pickaxe",
@@ -110593,7 +110593,7 @@
       "BasePrice": 184,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Axe": {
       "DefName": "Kiiro_Axe",
@@ -110608,7 +110608,7 @@
       "BasePrice": 134,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Hoe": {
       "DefName": "Kiiro_Hoe",
@@ -110623,7 +110623,7 @@
       "BasePrice": 142,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Hammer": {
       "DefName": "Kiiro_Hammer",
@@ -110638,7 +110638,7 @@
       "BasePrice": 162,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_KitchenKnife": {
       "DefName": "Kiiro_KitchenKnife",
@@ -110653,7 +110653,7 @@
       "BasePrice": 72,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_Slice": {
       "DefName": "Kiiro_Slice",
@@ -110668,7 +110668,7 @@
       "BasePrice": 78,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Kiiro_FishingRod": {
       "DefName": "Kiiro_FishingRod",
@@ -110683,7 +110683,7 @@
       "BasePrice": 132,
       "Category": "Weapon",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_BabyOnesie": {
       "DefName": "Apparel_BabyOnesie",
@@ -110758,7 +110758,7 @@
       "BasePrice": 1,
       "Category": "Meat",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Techprint_Kiiro_Apparel_Maid": {
       "DefName": "Techprint_Kiiro_Apparel_Maid",
@@ -110773,7 +110773,7 @@
       "BasePrice": 600,
       "Category": "Techprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Techprint_Kiiro_AutoLauncher": {
       "DefName": "Techprint_Kiiro_AutoLauncher",
@@ -110788,7 +110788,7 @@
       "BasePrice": 1600,
       "Category": "Techprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Techprint_Kiiro_PrototypeGun": {
       "DefName": "Techprint_Kiiro_PrototypeGun",
@@ -110803,7 +110803,7 @@
       "BasePrice": 2200,
       "Category": "Techprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Techprint_Kiiro_Apparel_IV": {
       "DefName": "Techprint_Kiiro_Apparel_IV",
@@ -110818,7 +110818,7 @@
       "BasePrice": 1600,
       "Category": "Techprints",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "TRPLNT_Kiiro_Schizonepeta": {
       "DefName": "TRPLNT_Kiiro_Schizonepeta",
@@ -110833,7 +110833,7 @@
       "BasePrice": 5,
       "Category": "Flora",
       "Enabled": true,
-      "modactive": true
+      "modactive": false
     },
     "Apparel_PKCVacsuitHelmetA": {
       "DefName": "Apparel_PKCVacsuitHelmetA",
@@ -114688,7 +114688,7 @@
       "BasePrice": 1500,
       "Category": "Natural",
       "Enabled": true,
-      "modactive": false
+      "modactive": true
     },
     "SiringOrgans": {
       "DefName": "SiringOrgans",
@@ -114703,7 +114703,7 @@
       "BasePrice": 1500,
       "Category": "Natural",
       "Enabled": true,
-      "modactive": false
+      "modactive": true
     },
     "BasicReproductiveProsthetic_Carry": {
       "DefName": "BasicReproductiveProsthetic_Carry",
@@ -114718,7 +114718,7 @@
       "BasePrice": 400,
       "Category": "Prosthetic",
       "Enabled": true,
-      "modactive": false
+      "modactive": true
     },
     "BasicReproductiveProsthetic_Sire": {
       "DefName": "BasicReproductiveProsthetic_Sire",
@@ -114733,7 +114733,7 @@
       "BasePrice": 400,
       "Category": "Prosthetic",
       "Enabled": true,
-      "modactive": false
+      "modactive": true
     },
     "BionicReproductiveProsthetic_Carry": {
       "DefName": "BionicReproductiveProsthetic_Carry",
@@ -114748,7 +114748,7 @@
       "BasePrice": 2500,
       "Category": "Bionic",
       "Enabled": true,
-      "modactive": false
+      "modactive": true
     },
     "BionicReproductiveProsthetic_Sire": {
       "DefName": "BionicReproductiveProsthetic_Sire",
@@ -114763,7 +114763,7 @@
       "BasePrice": 2500,
       "Category": "Bionic",
       "Enabled": true,
-      "modactive": false
+      "modactive": true
     },
     "VREA_CyberwareTWOZEROSEVENSEVEN_OS": {
       "DefName": "VREA_CyberwareTWOZEROSEVENSEVEN_OS",
@@ -174252,6 +174252,261 @@
       "Mod": "Grave Fertility & Memorials",
       "BasePrice": 34,
       "Category": "Misc",
+      "Enabled": true,
+      "modactive": true
+    },
+    "SBC_BabyCarrier": {
+      "DefName": "SBC_BabyCarrier",
+      "CustomName": "Baby carrier",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "SimpleBabyCarry",
+      "BasePrice": 95,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "SBC_ClothBabySling": {
+      "DefName": "SBC_ClothBabySling",
+      "CustomName": "Cloth baby sling",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "SimpleBabyCarry",
+      "BasePrice": 62,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "SBC_KidBabyCarrier": {
+      "DefName": "SBC_KidBabyCarrier",
+      "CustomName": "Kid's baby carrier",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "SimpleBabyCarry",
+      "BasePrice": 53,
+      "Category": "Children's Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "SBC_KidClothBabySling": {
+      "DefName": "SBC_KidClothBabySling",
+      "CustomName": "Kid's cloth baby sling",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "SimpleBabyCarry",
+      "BasePrice": 31,
+      "Category": "Children's Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "SBC_KidTribalBabySling": {
+      "DefName": "SBC_KidTribalBabySling",
+      "CustomName": "Kid's tribal baby sling",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "SimpleBabyCarry",
+      "BasePrice": 51,
+      "Category": "Children's Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "SBC_SpacerCarrier": {
+      "DefName": "SBC_SpacerCarrier",
+      "CustomName": "Spacer carrier",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "SimpleBabyCarry",
+      "BasePrice": 820,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "SBC_TribalBabySling": {
+      "DefName": "SBC_TribalBabySling",
+      "CustomName": "Tribal baby sling",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": true,
+      "Mod": "SimpleBabyCarry",
+      "BasePrice": 103,
+      "Category": "Apparel",
+      "Enabled": true,
+      "modactive": true
+    },
+    "ARS_FRA_smg_MGDPM9_Unique": {
+      "DefName": "ARS_FRA_smg_MGDPM9_Unique",
+      "CustomName": "Unique MGD PM-9",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Arsenal - France Weapon Pack",
+      "BasePrice": 8625,
+      "Category": "Weapon",
+      "Enabled": true,
+      "modactive": true
+    },
+    "ARS_FRA_smg_MGDPM9G": {
+      "DefName": "ARS_FRA_smg_MGDPM9G",
+      "CustomName": "MGD PM-9",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": true,
+      "IsWearable": false,
+      "Mod": "Arsenal - France Weapon Pack",
+      "BasePrice": 225,
+      "Category": "Weapon",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_RawNoriSeaweed": {
+      "DefName": "VCE_RawNoriSeaweed",
+      "CustomName": "Nori seaweed",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1000,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Cooking Expanded - Sushi",
+      "BasePrice": 1,
+      "Category": "Vegetarian",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Sushi_Simple": {
+      "DefName": "VCE_Sushi_Simple",
+      "CustomName": "Simple sushi",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 150,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Cooking Expanded - Sushi",
+      "BasePrice": 15,
+      "Category": "Meals",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Sushi_Fine": {
+      "DefName": "VCE_Sushi_Fine",
+      "CustomName": "Fine sushi",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 150,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Cooking Expanded - Sushi",
+      "BasePrice": 20,
+      "Category": "Meals",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Sushi_Lavish": {
+      "DefName": "VCE_Sushi_Lavish",
+      "CustomName": "Lavish sushi",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 150,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Cooking Expanded - Sushi",
+      "BasePrice": 40,
+      "Category": "Meals",
+      "Enabled": true,
+      "modactive": true
+    },
+    "VCE_Sushi_Gourmet": {
+      "DefName": "VCE_Sushi_Gourmet",
+      "CustomName": "Gourmet sushi",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 150,
+      "LimitMode": "OneStack",
+      "IsUsable": true,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Vanilla Cooking Expanded - Sushi",
+      "BasePrice": 70,
+      "Category": "Meals",
+      "Enabled": true,
+      "modactive": true
+    },
+    "TRPLNT_VCE_NoriSeaweed": {
+      "DefName": "TRPLNT_VCE_NoriSeaweed",
+      "CustomName": "Nori seaweed",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Terraform Rimworld",
+      "BasePrice": 5,
+      "Category": "Flora",
+      "Enabled": true,
+      "modactive": true
+    },
+    "ARS_UniversalBench": {
+      "DefName": "ARS_UniversalBench",
+      "CustomName": "Universal arms workbench",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Arsenal - Core",
+      "BasePrice": 320,
+      "Category": "Production",
+      "Enabled": true,
+      "modactive": true
+    },
+    "T_FFF_OpenAir": {
+      "DefName": "T_FFF_OpenAir",
+      "CustomName": "Open air",
+      "HasQuantityLimit": true,
+      "QuantityLimit": 1,
+      "LimitMode": "OneStack",
+      "IsUsable": false,
+      "IsEquippable": false,
+      "IsWearable": false,
+      "Mod": "Terraform Rimworld",
+      "BasePrice": 5,
+      "Category": "Terrain",
       "Enabled": true,
       "modactive": true
     }

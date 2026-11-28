@@ -5397,7 +5397,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Kiiro Race",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "GreedyCat_0": {
@@ -5416,7 +5416,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Kiiro Race",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "FireFear_0": {
@@ -5435,7 +5435,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Kiiro Race",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "ToxicResistance_0": {
@@ -5456,7 +5456,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Kiiro Race",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "SharpEye_0": {
@@ -5477,7 +5477,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Kiiro Race",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "OldWound_0": {
@@ -5499,7 +5499,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Kiiro Race",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "KittyValor_0": {
@@ -5527,7 +5527,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Kiiro Race",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "AM_Ahimsa_0": {
