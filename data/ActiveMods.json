@@ -1,18 +1,18 @@
 {
-  "exportedAt": "2026-11-28T20:48:05.0640955Z",
-  "totalActiveMods": 516,
+  "exportedAt": "2026-12-04T20:03:23.2296894Z",
+  "totalActiveMods": 504,
   "mods": [
-    {
-      "author": "LimitedS",
-      "name": "[1.6] Realistic Human Sounds (Continued)",
-      "steamId": "3497264525",
-      "version": "1.6.5"
-    },
     {
       "author": "Veltaris",
       "name": "[AV] Mechanoid Skins",
       "steamId": "3667667489",
-      "version": "1.03.00"
+      "version": "1.03.01"
+    },
+    {
+      "author": "CaptoLamia",
+      "name": "[CAP] Biotech Nyaron HAR Addition 2",
+      "steamId": "3836862998",
+      "version": "0.1.1"
     },
     {
       "author": "Captolamia",
@@ -37,6 +37,12 @@
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
       "version": "1.57.0"
+    },
+    {
+      "author": "CaptoLamia",
+      "name": "[CAP]Nyaron Texture Enhancement Mod",
+      "steamId": "3699891614",
+      "version": "1.0.1"
     },
     {
       "author": "DRILLED_HEAD",
@@ -93,6 +99,12 @@
       "version": null
     },
     {
+      "author": "Nals",
+      "name": "[NL] Facial Animation - WIP",
+      "steamId": "1635901197",
+      "version": null
+    },
+    {
       "author": "Chicken Plucker,  Taranchuk",
       "name": "[RH2] Hand-To-Hand",
       "steamId": "2556532381",
@@ -135,6 +147,18 @@
       "version": null
     },
     {
+      "author": "HUGINN (Original author: Torann)",
+      "name": "A RimWorld of Magic (Continued)",
+      "steamId": "3823345404",
+      "version": "1.7.2.64"
+    },
+    {
+      "author": "Halituis Amaricanous",
+      "name": "A RimWorld of Magic Retextured",
+      "steamId": "3849335575",
+      "version": "1.1"
+    },
+    {
       "author": "Echo Foxtrot",
       "name": "Acceptable Barracks",
       "steamId": "2630967456",
@@ -165,12 +189,6 @@
       "version": null
     },
     {
-      "author": "金兔子拉面,  telardo",
-      "name": "AFU Cosmetic Gene Expanded",
-      "steamId": "2880942803",
-      "version": null
-    },
-    {
       "author": "Mlie",
       "name": "All Memories Fade",
       "steamId": "2800155563",
@@ -180,12 +198,6 @@
       "author": "Nina.Goblin",
       "name": "Allies are Helpful",
       "steamId": "3534920369",
-      "version": null
-    },
-    {
-      "author": "UnlimitedHugs",
-      "name": "Allow Tool",
-      "steamId": "761421485",
       "version": null
     },
     {
@@ -219,6 +231,12 @@
       "version": null
     },
     {
+      "author": "Lucius",
+      "name": "Alpha Genes Facial Animation",
+      "steamId": "3751293981",
+      "version": null
+    },
+    {
       "author": "Sarg Bjornson,  Helixien,  Cassie,  Allie",
       "name": "Alpha Memes",
       "steamId": "2661356814",
@@ -234,12 +252,6 @@
       "author": "leafzxg",
       "name": "Alpha Thrumbo Extension",
       "steamId": "3522618217",
-      "version": null
-    },
-    {
-      "author": "Densevoid",
-      "name": "Always Unique Ideologies",
-      "steamId": "2910768401",
       "version": null
     },
     {
@@ -303,12 +315,6 @@
       "version": null
     },
     {
-      "author": "Myf",
-      "name": "Ars Mythica - Lightseeker",
-      "steamId": "3068154233",
-      "version": null
-    },
-    {
       "author": "ZIOM",
       "name": "Arsenal - America Founding Weapon Pack",
       "steamId": "3818357505",
@@ -318,7 +324,7 @@
       "author": "ZIOM",
       "name": "Arsenal - Core",
       "steamId": "3807049445",
-      "version": "1.6.0"
+      "version": "1.6.1"
     },
     {
       "author": "ZIOM",
@@ -381,12 +387,6 @@
       "version": null
     },
     {
-      "author": "Defi",
-      "name": "Auto-Cut Blight - 1.6",
-      "steamId": "3520167264",
-      "version": null
-    },
-    {
       "author": "AUTOMATIC",
       "name": "Autocleaner",
       "steamId": "2051042827",
@@ -402,6 +402,12 @@
       "author": "Ben",
       "name": "Automatic Night Owl",
       "steamId": "2056012179",
+      "version": null
+    },
+    {
+      "author": "arekku255 (1.7 update); Erisss,  FacePlus,  Ksisa,  XY78",
+      "name": "Avali Continued (1.7)",
+      "steamId": "3841557484",
       "version": null
     },
     {
@@ -495,12 +501,6 @@
       "version": null
     },
     {
-      "author": "Olli",
-      "name": "Butter++",
-      "steamId": "3643170015",
-      "version": null
-    },
-    {
       "author": "Andreas Pardeike",
       "name": "Camera+",
       "steamId": "867467808",
@@ -556,8 +556,8 @@
     },
     {
       "author": "Heather Athebyne",
-      "name": "Children Learn on Caravan [USE NEW FORK!]",
-      "steamId": "3497730368",
+      "name": "Children Learn on Caravan (Continued)",
+      "steamId": "3811638548",
       "version": null
     },
     {
@@ -582,12 +582,6 @@
       "author": "Leo39994",
       "name": "Clean Research Sort",
       "steamId": "3566639513",
-      "version": null
-    },
-    {
-      "author": "Ren7z",
-      "name": "Clean Textures",
-      "steamId": "2865361569",
       "version": null
     },
     {
@@ -867,6 +861,12 @@
       "version": null
     },
     {
+      "author": "Valadriel The Mad",
+      "name": "Facial Animation Custom Head Fix",
+      "steamId": "3839278794",
+      "version": "1.0.2"
+    },
+    {
       "author": "IcyCheeseCake",
       "name": "Faction - Elves",
       "steamId": "3726293423",
@@ -1089,9 +1089,9 @@
       "version": null
     },
     {
-      "author": "UnlimitedHugs",
-      "name": "HugsLib",
-      "steamId": "818773962",
+      "author": "WorldLeader",
+      "name": "HugsLib - 1.7 Waylith Fix (Continued)",
+      "steamId": "3844683842",
       "version": null
     },
     {
@@ -1143,10 +1143,10 @@
       "version": null
     },
     {
-      "author": "anobs,  jecrell, contributors",
-      "name": "JecsTools Unofficial 1.6 BETA",
-      "steamId": "3524247750",
-      "version": null
+      "author": "Zaljerem",
+      "name": "JecsLite - A RimWorld of Magic",
+      "steamId": "3312959701",
+      "version": "1.0.6"
     },
     {
       "author": "Megamech",
@@ -1165,6 +1165,12 @@
       "name": "Just Put It Over There",
       "steamId": "2856471776",
       "version": "1.7.0"
+    },
+    {
+      "author": "keyz182",
+      "name": "Keyz' Allow Utilities",
+      "steamId": "3524716849",
+      "version": "1.8.0"
     },
     {
       "author": "Kilo",
@@ -1212,7 +1218,7 @@
       "author": "ilyvion",
       "name": "Loading Progress",
       "steamId": "3535481557",
-      "version": "0.21.1"
+      "version": "0.21.2"
     },
     {
       "author": "Nekoemi, zed_0xff",
@@ -1279,12 +1285,6 @@
       "name": "Mid-saver Saver",
       "steamId": "3261311100",
       "version": "1.10.1"
-    },
-    {
-      "author": "ViralReaction",
-      "name": "Missile Girl - Performance Mod",
-      "steamId": "3712928623",
-      "version": null
     },
     {
       "author": "Fluffy",
@@ -1389,12 +1389,6 @@
       "version": null
     },
     {
-      "author": "Mr.Wireman",
-      "name": "No conduit on Gravship",
-      "steamId": "3526067333",
-      "version": "1.3"
-    },
-    {
       "author": "Jdalt40",
       "name": "No More Lethal Damage Threshold",
       "steamId": "2657551690",
@@ -1461,6 +1455,12 @@
       "version": null
     },
     {
+      "author": "Farmradish",
+      "name": "Nyaron race",
+      "steamId": "1854376306",
+      "version": null
+    },
+    {
       "author": "Nikuhaku",
       "name": "Objection",
       "steamId": "3511857004",
@@ -1506,12 +1506,6 @@
       "author": "José Ángel Soler Ortiz,  Densevoid",
       "name": "Peer Pressure (Continued)",
       "steamId": "3605155621",
-      "version": null
-    },
-    {
-      "author": "Taranchuk",
-      "name": "Performance Optimizer",
-      "steamId": "2664723367",
       "version": null
     },
     {
@@ -1617,12 +1611,6 @@
       "version": null
     },
     {
-      "author": "Verniy709",
-      "name": "Realistic Humansounds HAR Patch",
-      "steamId": "2505010072",
-      "version": null
-    },
-    {
       "author": "Helixien,  Oracle of Thessia",
       "name": "ReBuild: Doors and Corners",
       "steamId": "3262718980",
@@ -1639,12 +1627,6 @@
       "name": "Red Army (Continued)",
       "steamId": "2471982147",
       "version": "1.7.0"
-    },
-    {
-      "author": "StockSounds",
-      "name": "Reese's Avali Race 2",
-      "steamId": "3601277243",
-      "version": null
     },
     {
       "author": "あめがくる",
@@ -1696,15 +1678,15 @@
     },
     {
       "author": "VexedTrees",
-      "name": "Rim-Elves",
-      "steamId": "3028702598",
-      "version": null
-    },
-    {
-      "author": "VexedTrees",
       "name": "Rim-Gnoblins",
       "steamId": "3018569666",
       "version": null
+    },
+    {
+      "author": "Rimblings contributors",
+      "name": "Rimblings",
+      "steamId": "3806903620",
+      "version": "0.2.6"
     },
     {
       "author": "Airo",
@@ -1827,15 +1809,21 @@
       "version": null
     },
     {
+      "author": "HUGINN",
+      "name": "RWoM Core (Ability Framework)",
+      "steamId": "3833946439",
+      "version": "1.7.2.0"
+    },
+    {
+      "author": "HUGINN (RWoM original author: Torann)",
+      "name": "RWoM Integrations",
+      "steamId": "3833946677",
+      "version": "1.7.2.21"
+    },
+    {
       "author": "ScarKy0",
       "name": "Scar's Basic Farming",
       "steamId": "3171158551",
-      "version": null
-    },
-    {
-      "author": "Neronix17",
-      "name": "Seamless Embrasures",
-      "steamId": "2290689449",
       "version": null
     },
     {
@@ -1857,34 +1845,16 @@
       "version": "2.0.0"
     },
     {
-      "author": "Neronix17",
-      "name": "Shield Generators",
-      "steamId": "2540563802",
-      "version": null
-    },
-    {
       "author": "Mlie",
       "name": "Show Me Your Hands",
       "steamId": "2475965842",
-      "version": "1.7.2"
+      "version": "1.7.3"
     },
     {
       "author": "Zaljerem",
       "name": "Simple FX: Shinies (Continued)",
       "steamId": "3266722212",
       "version": "1.0.8"
-    },
-    {
-      "author": "Owlchemist,  Mlie",
-      "name": "Simple FX: Smoke",
-      "steamId": "3261314247",
-      "version": null
-    },
-    {
-      "author": "Owlchemist",
-      "name": "Simple FX: Splashes",
-      "steamId": "3261109179",
-      "version": "1.2.2"
     },
     {
       "author": "Atlas",
@@ -1902,7 +1872,7 @@
       "author": "B4ttl3m3d (Dev),  Pumpkinlass (Art)",
       "name": "SimpleBabyCarry",
       "steamId": "3692756679",
-      "version": "6.1.0"
+      "version": "7.0.0"
     },
     {
       "author": "okradonkey",
@@ -1977,24 +1947,6 @@
       "version": "1.7.0"
     },
     {
-      "author": "jptrrs",
-      "name": "SpeakUp",
-      "steamId": "2502518544",
-      "version": null
-    },
-    {
-      "author": "solidsnake8608",
-      "name": "SpeakUp Child",
-      "steamId": "2785687159",
-      "version": null
-    },
-    {
-      "author": "You",
-      "name": "SpeakUp Extension",
-      "steamId": "3383734373",
-      "version": null
-    },
-    {
       "author": "X",
       "name": "Spray Transfer",
       "steamId": "3490194365",
@@ -2037,12 +1989,6 @@
       "version": "1.7.0"
     },
     {
-      "author": "Neronix17",
-      "name": "Tabula Rasa",
-      "steamId": "1660622094",
-      "version": null
-    },
-    {
       "author": "cyanobot",
       "name": "Talking Isn't Everything",
       "steamId": "3265662295",
@@ -2055,9 +2001,9 @@
       "version": null
     },
     {
-      "author": "void",
-      "name": "Terraform Rimworld",
-      "steamId": "1874652867",
+      "author": "Hope",
+      "name": "Terrain Maker",
+      "steamId": "3433274002",
       "version": null
     },
     {
@@ -2119,12 +2065,6 @@
       "name": "Tinkering Bench and Biohacking Station",
       "steamId": "3522976063",
       "version": "1.1"
-    },
-    {
-      "author": "cyanobot",
-      "name": "Toddlers",
-      "steamId": "2903359152",
-      "version": null
     },
     {
       "author": "AUTOMATIC",
@@ -2685,6 +2625,12 @@
       "version": null
     },
     {
+      "author": "Oskar Potocki,  Taranchuk,  Sarg Bjornson",
+      "name": "Vanilla Ranching Expanded",
+      "steamId": "3850550231",
+      "version": null
+    },
+    {
       "author": "OskarPotocki,  Sarg Bjornson,  xrushha",
       "name": "Vanilla Recycling Expanded",
       "steamId": "3155781848",
@@ -3042,24 +2988,6 @@
       "author": "Zaltys",
       "name": "Wild Pokémon [1.6]",
       "steamId": "3643078559",
-      "version": null
-    },
-    {
-      "author": "MelonDove,  Ancot",
-      "name": "Wolfein Race",
-      "steamId": "3473140562",
-      "version": null
-    },
-    {
-      "author": "Zoshsgahdnkc",
-      "name": "Wolfein Race Extra Genes",
-      "steamId": "3728917646",
-      "version": "0.1"
-    },
-    {
-      "author": "Ancot,  MelonDove",
-      "name": "Wolfein Race Gene Patch",
-      "steamId": "3473178683",
       "version": null
     },
     {
