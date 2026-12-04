@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-04T20:03:23.2296894Z",
-  "totalActiveMods": 504,
+  "exportedAt": "2026-12-04T21:11:09.7995190Z",
+  "totalActiveMods": 506,
   "mods": [
     {
       "author": "Veltaris",
@@ -825,6 +825,12 @@
       "version": null
     },
     {
+      "author": "Marukun",
+      "name": "Earth-like planet",
+      "steamId": "3760877232",
+      "version": null
+    },
+    {
       "author": "alite",
       "name": "EBSG Framework",
       "steamId": "3112549163",
@@ -1608,6 +1614,12 @@
       "author": "7h0m4s",
       "name": "Readable Numbers",
       "steamId": "3762441264",
+      "version": null
+    },
+    {
+      "author": "Kothliim",
+      "name": "Realistic Planets 2",
+      "steamId": "3776715150",
       "version": null
     },
     {

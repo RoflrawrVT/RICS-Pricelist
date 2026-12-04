@@ -1295,7 +1295,7 @@
   },
   "TM_SpiritTD": {
     "DisplayName": "spirit",
-    "Enabled": true,
+    "Enabled": false,
     "ModActive": true,
     "BasePrice": 1500,
     "MinAge": 16,
@@ -1394,7 +1394,9 @@
       "VRE_Bruxa": 1.0,
       "VRESaurids_Saurid": 1.0,
       "Wolfein_Xenotype": 1.0,
-      "Wolfein_Xenotype_PureBlood": 1.0
+      "Wolfein_Xenotype_PureBlood": 1.0,
+      "Nyaron": 1500.0,
+      "NyaronSanguophage": 1500.0
     },
     "EnabledXenotypes": {
       "Baseliner": true,
@@ -1482,7 +1484,9 @@
       "VRE_Bruxa": true,
       "VRESaurids_Saurid": true,
       "Wolfein_Xenotype": false,
-      "Wolfein_Xenotype_PureBlood": false
+      "Wolfein_Xenotype_PureBlood": false,
+      "Nyaron": true,
+      "NyaronSanguophage": true
     }
   },
   "Avali": {
